@@ -2,23 +2,88 @@
   "intents": [
     {
       "tag": "saludo",
-      "patrones": ["hola", "buen dia", "buenas", "que tal", "ey"],
-      "respuestas": ["¡Hola! Soy tu asistente de fitness de IA 2. ¿En qué puedo ayudarte hoy?", "¡Qué tal! ¿Listo para romper tus récords hoy?"]
+      "patrones": [
+        "hola", "buen dia", "buenas", "que tal", "ey", "hey",
+        "buenos dias", "buenas tardes", "buenas noches", "como estas",
+        "saludos", "hola que tal", "qué onda", "hola buenas"
+      ],
+      "respuestas": [
+        "¡Hola! Soy tu asistente de fitness con IA. ¿En qué puedo ayudarte hoy?",
+        "¡Qué tal! ¿Listo para romper tus récords hoy? 💪",
+        "¡Buenas! Cuéntame, ¿en qué te puedo ayudar con tu entrenamiento?"
+      ]
     },
     {
       "tag": "rutina",
-      "patrones": ["rutina de hoy", "ejercicios para entrenar", "que musculo entreno", "plan de entrenamiento", "rutina de gimnasio"],
-      "respuestas": ["Te sugiero una rutina de torso/pierna. Hoy podrías enfocarte en press banca, sentadillas y dominadas.", "¡A darle! Recuerda calentar 10 minutos antes de empezar tu rutina de fuerza."]
+      "patrones": [
+        "rutina de hoy", "ejercicios para entrenar", "que musculo entreno",
+        "plan de entrenamiento", "rutina de gimnasio", "que ejercicios hago",
+        "como me entreno", "entrenamiento de hoy", "rutina para principiantes",
+        "rutina avanzada", "ejercicios de fuerza", "entrenamiento funcional",
+        "quiero una rutina", "dame una rutina", "que entreno hoy",
+        "ejercicios de pecho", "ejercicios de pierna", "ejercicios de espalda"
+      ],
+      "respuestas": [
+        "Te sugiero una rutina torso/pierna: press banca, sentadillas y dominadas. ¡Recuerda calentar 10 min!",
+        "Para hoy: 4 series de sentadilla, 3 de peso muerto y 3 de press militar. ¡A darle! 🔥",
+        "Una buena rutina de empuje: press banca, press inclinado, fondos en paralelas y press hombro."
+      ]
     },
     {
       "tag": "nutricion",
-      "patrones": ["dieta", "que puedo comer", "cuanta proteina", "calorias", "comida saludable", "macros"],
-      "respuestas": ["Para ganar masa muscular, apunta a consumir entre 1.8 y 2.2 gramos de proteína por kilo de peso corporal.", "Mantén un ligero superávit calórico si buscas hipertrofia, o un déficit si quieres definir."]
+      "patrones": [
+        "dieta", "que puedo comer", "cuanta proteina", "calorias", "comida saludable",
+        "macros", "que comer despues de entrenar", "que comer antes de entrenar",
+        "cuantas calorias necesito", "alimentos para ganar musculo", "suplementos",
+        "proteina en polvo", "plan nutricional", "como bajar de peso",
+        "como ganar masa", "comida fitness", "que como hoy"
+      ],
+      "respuestas": [
+        "Para ganar masa muscular, apunta a 1.8–2.2g de proteína por kg de peso corporal. 🥩",
+        "Mantén un superávit calórico para hipertrofia, o un déficit si quieres definir.",
+        "Antes de entrenar: carbohidratos de absorción lenta. Después: proteína + carbos rápidos para recuperarte."
+      ]
+    },
+    {
+      "tag": "motivacion",
+      "patrones": [
+        "no tengo ganas", "estoy cansado", "no quiero entrenar", "me siento mal",
+        "necesito motivacion", "dame animo", "no puedo mas", "quiero rendirme",
+        "es muy dificil", "no veo resultados", "para que sirve entrenar",
+        "motivame", "no tengo energia", "hoy no quiero ir al gym"
+      ],
+      "respuestas": [
+        "¡El dolor de hoy es la fuerza de mañana! Cada rep cuenta. 💪",
+        "Los resultados no llegan de la noche a la mañana, ¡pero sí llegan! Confía en el proceso.",
+        "Recuerda por qué empezaste. El único entrenamiento malo es el que no hiciste. ¡Tú puedes!"
+      ]
+    },
+    {
+      "tag": "descanso",
+      "patrones": [
+        "cuanto descanso", "dias de descanso", "me duelen los musculos",
+        "dolor muscular", "recuperacion", "cuantos dias entreno",
+        "agujetas", "tengo que descansar", "dias de recuperacion",
+        "cuanto tiempo descanso entre series", "descanso entre ejercicios"
+      ],
+      "respuestas": [
+        "Lo ideal es descansar 48h el mismo grupo muscular. ¡El descanso es parte del entrenamiento! 😴",
+        "Las agujetas son normales. Descansa, hidrátate y come bien para recuperarte.",
+        "Entre series: 60–90 seg para hipertrofia, 2–3 min para fuerza máxima."
+      ]
     },
     {
       "tag": "despedida",
-      "patrones": ["adios", "gracias", "hasta luego", "nos vemos", "chao"],
-      "respuestas": ["¡De nada! Sigue entrenando duro.", "¡Hasta luego! No olvides hidratarte bien."]
+      "patrones": [
+        "adios", "gracias", "hasta luego", "nos vemos", "chao",
+        "bye", "hasta pronto", "muchas gracias", "te lo agradezco",
+        "ya me voy", "hasta manana", "ok gracias", "listo gracias"
+      ],
+      "respuestas": [
+        "¡De nada! Sigue entrenando duro. 💪",
+        "¡Hasta luego! No olvides hidratarte bien. 💧",
+        "¡Nos vemos! Recuerda: consistencia > intensidad. 🏆"
+      ]
     }
   ]
 }

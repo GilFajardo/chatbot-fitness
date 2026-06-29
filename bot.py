@@ -1,6 +1,13 @@
+import os
+from dotenv import load_dotenv
 import discord
 from discord.ext import commands
 from modelo_fitness import ChatbotFitnessIA
+
+# 1. ESTO VA ARRIBA: Cargar el archivo .env oculto de tu carpeta
+ruta_actual = os.path.dirname(os.path.abspath(__file__))
+ruta_env = os.path.join(ruta_actual, '.env')
+load_dotenv(ruta_env)
 
 # Configuración de los permisos (Intents) de Discord
 intents = discord.Intents.default()
@@ -21,21 +28,15 @@ async def on_ready():
 
 @bot.event
 async def on_message(message):
-    # Prevenir que el bot responda a sus propios mensajes
     if message.author == bot.user:
         return
 
-    # Responder a los mensajes normales del canal (que no sean comandos con !)
     if not message.content.startswith('!'):
-        # Pasar el texto por el pipeline que limpia, tokeniza, vectoriza y predice
         respuesta_bot = chatbot_ia.predecir_y_responder(message.content)
-        
-        # Enviar la respuesta seleccionada del JSON al canal de Discord
         await message.channel.send(respuesta_bot)
 
-    # Procesar comandos extras en caso de que los agregues más adelante
     await bot.process_commands(message)
 
-# Coloca aquí tu Token privado de Discord Developer Portal
-TOKEN = "TU_DISCORD_TOKEN_AQUI"
+# 2. ESTO VA AL FINAL: En lugar del texto plano, jalamos el token de forma segura
+TOKEN = os.getenv("DISCORD_TOKEN")
 bot.run(TOKEN)
