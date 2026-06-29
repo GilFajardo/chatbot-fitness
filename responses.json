@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patrones": ["hola", "buen dia", "buenas", "que tal", "ey"],
+      "respuestas": ["¡Hola! Soy tu asistente de fitness de IA 2. ¿En qué puedo ayudarte hoy?", "¡Qué tal! ¿Listo para romper tus récords hoy?"]
+    },
+    {
+      "tag": "rutina",
+      "patrones": ["rutina de hoy", "ejercicios para entrenar", "que musculo entreno", "plan de entrenamiento", "rutina de gimnasio"],
+      "respuestas": ["Te sugiero una rutina de torso/pierna. Hoy podrías enfocarte en press banca, sentadillas y dominadas.", "¡A darle! Recuerda calentar 10 minutos antes de empezar tu rutina de fuerza."]
+    },
+    {
+      "tag": "nutricion",
+      "patrones": ["dieta", "que puedo comer", "cuanta proteina", "calorias", "comida saludable", "macros"],
+      "respuestas": ["Para ganar masa muscular, apunta a consumir entre 1.8 y 2.2 gramos de proteína por kilo de peso corporal.", "Mantén un ligero superávit calórico si buscas hipertrofia, o un déficit si quieres definir."]
+    },
+    {
+      "tag": "despedida",
+      "patrones": ["adios", "gracias", "hasta luego", "nos vemos", "chao"],
+      "respuestas": ["¡De nada! Sigue entrenando duro.", "¡Hasta luego! No olvides hidratarte bien."]
+    }
+  ]
+}
